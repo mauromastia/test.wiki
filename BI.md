@@ -1,3 +1,6 @@
+![test](C:\Users\Hadrian\Desktop\Imagen2)
+
+
 Using Business Intelligence to Tell Your Product’s Performance Story
 June 11, 2020 by Guest Blogger
 Editor’s note: The following is a guest post by Chartio. If you’re interested in writing a piece for us, contact gaby@productschool.com
