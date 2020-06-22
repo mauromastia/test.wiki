@@ -1,5 +1,5 @@
 ![test](C:\Users\Hadrian\Desktop\Imagen2)
-
+![test](https://lh5.googleusercontent.com/TvnfGSu87V05w1Elwo8tl7uDt9MOAUVISyHI2W172lpVNRLXmKf_6NFtrpS3TWhLjQ1TNJz9hDVLDlQ0IcM4cwOEe0xOgNLXOwlRKOw52qLMr0ZxJTUDdxrt6lQJMhrQf0BT-LXx)
 
 Using Business Intelligence to Tell Your Product’s Performance Story
 June 11, 2020 by Guest Blogger
